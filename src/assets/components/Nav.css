@@ -1,0 +1,24 @@
+
+   .title{
+    overflow: hidden;
+
+   }
+   .toggle{
+    display: none;
+   }
+@media (max-width: 330px) {
+    .toggle {
+        display: block;
+        margin-right: 20px;
+    }
+
+    .title {
+        font-size: 10px;
+        height: 20px;
+        
+    }
+    .temp{
+        display: none;
+    }
+}
+
